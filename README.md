@@ -1,7 +1,7 @@
 <div align="center">
   
 [![GitHub](https://img.shields.io/badge/GitHub-IllangasingheIMDP-181717?style=for-the-badge&logo=github)](https://github.com/IllangasingheIMDP)
-[![Portfolio](https://img.shields.io/badge/Portfolio-dasun.codes-ff69b4?style=for-the-badge&logo=firefox)](https://dasun.codes)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dasun.codes-ff69b4?style=for-the-badge&logo=firefox)](https://dasun.work)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/dasun-illangasinghe-69a9192ab)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:dasunpramodya616@gmail.com)
 
@@ -249,7 +249,7 @@ print("Ready to build the future with code and data! 🚀")
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/dasun-illangasinghe-69a9192ab)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://dasun.codes)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://dasun.work)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dasunpramodya616@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IllangasingheIMDP)
 
